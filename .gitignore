@@ -1,0 +1,39 @@
+# CodeIgniter 4 .gitignore
+
+# Environment files
+.env
+.env.php
+.env.*
+
+# Composer dependencies
+/vendor/
+composer.phar
+
+# Writable directory contents (logs, cache, sessions, etc.)
+/writable/*
+!/writable/.gitkeep
+!/writable/index.html
+!/writable/.htaccess
+
+# Public uploads
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# PHPUnit / Testing
+.phpunit.result.cache
+tests/_support/_generated/
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# IDEs/Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
